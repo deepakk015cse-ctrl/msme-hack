@@ -1,0 +1,180 @@
+@import "tailwindcss";
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-slide-in-right {
+  animation: slideInRight 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-slide-in-left {
+  animation: slideInLeft 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.5s ease-out forwards;
+}
+
+/* Custom Scrollbar Styling for a premium, sleek feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Global Dark Mode Overrides for "Sleek Interface" Theme compliance */
+.dark {
+  color-scheme: dark;
+}
+
+/* Card and Container background / border transformations in Dark Mode */
+.dark .bg-white {
+  background-color: #0f172a !important; /* Cool Slate 900 */
+}
+.dark .bg-slate-50 {
+  background-color: #020617 !important; /* Cool Slate 950 */
+}
+.dark .bg-slate-50\/50 {
+  background-color: rgba(2, 6, 23, 0.5) !important;
+}
+.dark .border-slate-200 {
+  border-color: #1e293b !important; /* Cool Slate 800 */
+}
+.dark .border-slate-100 {
+  border-color: #1e293b !important;
+}
+.dark .border-slate-300 {
+  border-color: #334155 !important; /* Cool Slate 700 */
+}
+
+/* Text color transformations in Dark Mode for optimal AA contrast */
+.dark .text-slate-950 {
+  color: #f8fafc !important; /* slate-50 */
+}
+.dark .text-slate-900 {
+  color: #f8fafc !important; /* slate-50 */
+}
+.dark .text-slate-800 {
+  color: #f1f5f9 !important; /* slate-100 */
+}
+.dark .text-slate-700 {
+  color: #e2e8f0 !important; /* slate-200 */
+}
+.dark .text-slate-600 {
+  color: #cbd5e1 !important; /* slate-300 */
+}
+.dark .text-slate-500 {
+  color: #94a3b8 !important; /* slate-400 */
+}
+.dark .text-slate-400 {
+  color: #64748b !important; /* slate-500 */
+}
+
+/* Nested element and divider overrides in Dark Mode */
+.dark .divide-slate-50 > :not([hidden]) ~ :not([hidden]) {
+  border-color: #1e293b !important;
+}
+.dark .divide-slate-100 > :not([hidden]) ~ :not([hidden]) {
+  border-color: #1e293b !important;
+}
+.dark .divide-slate-200 > :not([hidden]) ~ :not([hidden]) {
+  border-color: #334155 !important;
+}
+
+/* Hover background styling in Dark Mode */
+.dark .hover\:bg-slate-50:hover {
+  background-color: #1e293b !important; /* Cool Slate 800 */
+}
+.dark .hover\:bg-slate-50\/50:hover {
+  background-color: rgba(30, 41, 59, 0.4) !important;
+}
+
+/* Form input, selection and placeholder accents in Dark Mode */
+.dark input, .dark select, .dark textarea {
+  background-color: #1e293b !important; /* slate-800 */
+  border-color: #334155 !important; /* slate-700 */
+  color: #f8fafc !important;
+}
+.dark input::placeholder, .dark textarea::placeholder {
+  color: #64748b !important;
+}
+.dark input:focus, .dark select:focus, .dark textarea:focus {
+  border-color: #3b82f6 !important;
+  --tw-ring-color: rgba(59, 130, 246, 0.15) !important;
+}
+
+/* Table element backgrounds */
+.dark tr:hover {
+  background-color: rgba(30, 41, 59, 0.3) !important;
+}
+.dark thead {
+  background-color: #020617 !important;
+}
+
+/* Helper details */
+.dark .bg-blue-50 {
+  background-color: rgba(59, 130, 246, 0.1) !important;
+}
+.dark .text-blue-600 {
+  color: #60a5fa !important; /* blue-400 */
+}
+
+/* Hide print layout elements */
+@media print {
+  aside, header, button, .relative, #assistant-chat-container, .no-print {
+    display: none !important;
+  }
+  main, #inventory-view-container, #reports-view-container {
+    padding: 0 !important;
+    margin: 0 !important;
+    background: white !important;
+    color: black !important;
+  }
+  table {
+    border: 1px solid #cbd5e1 !important;
+  }
+}

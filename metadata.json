@@ -1,0 +1,6 @@
+{
+  "name": "AI Smart Inventory & Production Management System",
+  "description": "A premium, modern AI-powered inventory and production management system for MSMEs, featuring real-time tracking, supplier management, production scheduling, and AI-driven demand forecasting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
